@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 40 30% 98%;
+    --foreground: 220 40% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 40% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 40% 15%;
+
+    --primary: 218 60% 27%; /* Navy */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 55% 15%; /* Deep Navy */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 20% 94%;
+    --muted-foreground: 220 14% 40%;
+
+    --accent: 38 92% 50%; /* Vibrant Gold */
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 18% 88%;
+    --input: 220 18% 88%;
+    --ring: 218 60% 27%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 120 20% 98%;
+    --sidebar-foreground: 148 39% 17%;
+    --sidebar-primary: 148 39% 17%;
+    --sidebar-primary-foreground: 120 20% 98%;
+    --sidebar-accent: 122 21% 90%;
+    --sidebar-accent-foreground: 148 39% 17%;
+    --sidebar-border: 122 21% 85%;
+    --sidebar-ring: 148 39% 17%;
+  }
+
+  .dark {
+    --background: 160 40% 10%;
+    --foreground: 150 20% 98%;
+
+    --card: 160 40% 12%;
+    --card-foreground: 150 20% 98%;
+
+    --popover: 160 40% 12%;
+    --popover-foreground: 150 20% 98%;
+
+    --primary: 152 76% 50%; /* Vibrant Mint */
+    --primary-foreground: 160 40% 15%;
+
+    --secondary: 158 64% 35%; /* Modern Emerald */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 160 40% 20%;
+    --muted-foreground: 150 20% 70%;
+
+    --accent: 38 92% 50%; /* Vibrant Gold */
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 160 40% 20%;
+    --input: 160 40% 20%;
+    --ring: 152 76% 50%;
+
+    --sidebar-background: 148 39% 10%;
+    --sidebar-foreground: 120 20% 98%;
+    --sidebar-primary: 115 27% 69%;
+    --sidebar-primary-foreground: 148 39% 17%;
+    --sidebar-accent: 148 39% 20%;
+    --sidebar-accent-foreground: 120 20% 98%;
+    --sidebar-border: 148 39% 20%;
+    --sidebar-ring: 115 27% 69%;
+  }
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 6rem;
+    scroll-behavior: smooth;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
